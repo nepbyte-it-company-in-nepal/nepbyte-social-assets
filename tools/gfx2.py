@@ -56,6 +56,12 @@ ul li i{flex:none;width:18px;height:18px;border-radius:50%;background:#E8213F;bo
 .reply{display:flex;gap:30px;margin-top:60px}
 .reply div{flex:1;text-align:center;font-weight:700;font-size:64px;padding:40px 0;border-radius:30px;border:3px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07)}
 .reply div.r{background:#E8213F;border-color:#E8213F}
+.card3d{margin-top:34px;height:var(--ch,400px);border-radius:36px;overflow:hidden;
+ background:radial-gradient(70% 80% at 50% 60%,#ffffff 0%,#eef1fb 100%);box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 3px rgba(232,33,63,.6);}
+.card3d img{width:100%;height:100%;object-fit:contain;padding:18px}.card3d.cover img{padding:0;object-fit:cover}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.g2 div{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:500;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 18px;line-height:1.2}
+.g2 div i{flex:none;width:14px;height:14px;border-radius:50%;background:#E8213F}
 .thumb{margin-top:50px;width:560px;border-radius:26px;border:4px solid #fff;box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(-3deg)}
 """
 
@@ -94,6 +100,14 @@ def render(s):
         inner = deco(h) + TOP + f"""<div class='num'><b>{s['n']}</b> / {s['of']}</div>
 <div class='body' style='top:270px'><div class='icon'><svg viewBox='0 0 96 96'>{ICONS[s['icon']]}</svg></div>
 <h1 style='--h1:{s.get('h1',76)}px'>{s['title']}</h1><div class='sub' style='--sub:32px'>{E(s['sub'])}</div><ul>{lis}</ul></div>""" + FOOT
+    elif t == 'feature':
+        g = ''.join(f"<div><i></i>{E(x)}</div>" for x in s['points'])
+        cov = ' cover' if s.get('cover') else ''
+        inner = deco(h) + TOP + f"""<div class='body' style='top:{s.get('top',185)}px'><span class='eyebrow'>{E(s['eyebrow'])}</span>
+<h1 style='--h1:{s.get('h1',68)}px;margin-top:20px'>{s['title']}</h1><div class='sub' style='--sub:30px;margin-top:14px'>{E(s['sub'])}</div>
+<div class='card3d{cov}' style='--ch:{s.get('ch',520)}px'><img src='{duri(ASSETS/s['img'])}'></div><div class='g2'>{g}</div></div>""" + FOOT
+    elif t == 'blank':
+        inner = deco(h) + TOP + f"<div class='body' style='top:1640px;text-align:center;right:80px'><div class='btn'>{E(s['btn'])}</div></div>" + FOOT
     elif t == 'cta':
         c = ''.join(f"<div><i>{E(k)}</i>{E(v)}</div>" for k, v in s['contact'])
         inner = deco(h) + TOP + f"""<div class='body' style='top:{top}px'><span class='eyebrow'>{E(s['eyebrow'])}</span>
