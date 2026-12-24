@@ -1,0 +1,162 @@
+[
+ {
+  "n": 1,
+  "file": "svc01.png",
+  "key": "WEBSITE",
+  "url": "https://nepbyte.com/services/website-design-and-development-in-nepal/",
+  "highlight": "Web Design",
+  "title": "Website Design & Development"
+ },
+ {
+  "n": 2,
+  "file": "svc02.png",
+  "key": "REDESIGN",
+  "url": "https://nepbyte.com/services/website-redesign-in-nepal/",
+  "highlight": "Redesign",
+  "title": "Website Redesign"
+ },
+ {
+  "n": 3,
+  "file": "svc03.png",
+  "key": "WORDPRESS",
+  "url": "https://nepbyte.com/services/wordpress-development-in-nepal/",
+  "highlight": "WordPress",
+  "title": "WordPress Development"
+ },
+ {
+  "n": 4,
+  "file": "svc04.png",
+  "key": "APP",
+  "url": "https://nepbyte.com/services/android-app-development-in-nepal/",
+  "highlight": "Android App",
+  "title": "Android App Development"
+ },
+ {
+  "n": 5,
+  "file": "svc05.png",
+  "key": "APP",
+  "url": "https://nepbyte.com/services/ios-app-development-in-nepal/",
+  "highlight": "iOS App",
+  "title": "iOS App Development"
+ },
+ {
+  "n": 6,
+  "file": "svc06.png",
+  "key": "SOFTWARE",
+  "url": "https://nepbyte.com/services/software-development-in-nepal/",
+  "highlight": "Software",
+  "title": "Custom Software Development"
+ },
+ {
+  "n": 7,
+  "file": "svc07.png",
+  "key": "DOMAIN",
+  "url": "https://nepbyte.com/services/domain-management-in-nepal/",
+  "highlight": "Domain",
+  "title": "Domain Registration & Management"
+ },
+ {
+  "n": 8,
+  "file": "svc08.png",
+  "key": "HOSTING",
+  "url": "https://nepbyte.com/services/web-hosting-service-in-nepal/",
+  "highlight": "Hosting",
+  "title": "Web Hosting"
+ },
+ {
+  "n": 9,
+  "file": "svc09.png",
+  "key": "AUTOMATION",
+  "url": "https://nepbyte.com/services/n8n-automation-in-nepal/",
+  "highlight": "Automation",
+  "title": "n8n Workflow Automation"
+ },
+ {
+  "n": 10,
+  "file": "svc10.png",
+  "key": "AI",
+  "url": "https://nepbyte.com/services/ai-agent-development-in-nepal/",
+  "highlight": "AI Agents",
+  "title": "AI Agent Development"
+ },
+ {
+  "n": 11,
+  "file": "svc11.png",
+  "key": "SEO",
+  "url": "https://nepbyte.com/services/seo-service-in-nepal/",
+  "highlight": "SEO",
+  "title": "SEO Services"
+ },
+ {
+  "n": 12,
+  "file": "svc12.png",
+  "key": "AEO",
+  "url": "https://nepbyte.com/services/aeo-service-in-nepal/",
+  "highlight": "AEO",
+  "title": "AEO: Answer Engine Optimization"
+ },
+ {
+  "n": 13,
+  "file": "svc13.png",
+  "key": "GEO",
+  "url": "https://nepbyte.com/services/geo-service-in-nepal/",
+  "highlight": "GEO",
+  "title": "GEO: Generative Engine Optimization"
+ },
+ {
+  "n": 14,
+  "file": "svc14.png",
+  "key": "AIO",
+  "url": "https://nepbyte.com/services/aio-service-in-nepal/",
+  "highlight": "AIO",
+  "title": "AIO: AI Overview Optimization"
+ },
+ {
+  "n": 15,
+  "file": "svc15.png",
+  "key": "MARKETING",
+  "url": "https://nepbyte.com/services/digital-marketing-service-in-nepal/",
+  "highlight": "Marketing",
+  "title": "Digital Marketing"
+ },
+ {
+  "n": 16,
+  "file": "svc16.png",
+  "key": "GOOGLE ADS",
+  "url": "https://nepbyte.com/services/google-ads-service-in-nepal/",
+  "highlight": "Google Ads",
+  "title": "Google Ads Management"
+ },
+ {
+  "n": 17,
+  "file": "svc17.png",
+  "key": "META ADS",
+  "url": "https://nepbyte.com/services/meta-ads-service-in-nepal/",
+  "highlight": "Meta Ads",
+  "title": "Meta Ads Management"
+ },
+ {
+  "n": 18,
+  "file": "svc18.png",
+  "key": "CONTENT",
+  "url": "https://nepbyte.com/services/content-marketing-in-nepal/",
+  "highlight": "Content",
+  "title": "Content Writing & Marketing"
+ },
+ {
+  "n": 19,
+  "file": "svc19.png",
+  "key": "DESIGN",
+  "url": "https://nepbyte.com/services/graphic-design-in-nepal/",
+  "highlight": "Graphic Design",
+  "title": "Graphic Design"
+ },
+ {
+  "n": 20,
+  "file": "svc20.png",
+  "key": "VIDEO",
+  "url": "https://nepbyte.com/services/ai-video-editing-in-nepal/",
+  "highlight": "AI Video",
+  "title": "AI Video Editing"
+ }
+]
